@@ -157,7 +157,7 @@ Title: "DeathCertificate Example2"
 *  section[DeathInvestigation].entry[DeathLocation] = Reference(DeathLocation-Example1)
 *  section[DeathInvestigation].entry[InjuryLocation] = Reference(InjuryLocation-Example1)
 *  section[DeathInvestigation].entry[InjuryIncident] = Reference(InjuryIncident-Example2)
-*  section[DeathInvestigation].entry[DeathDate] = Reference(DeathDate-Example2)
+*  section[DeathInvestigation].entry[DeathDate] = Reference(DeathDate-Example2-UnkDateTime)
 *  section[DeathInvestigation].entry[SurgeryDate] = Reference(SurgeryDate-Example1)
 *  section[DeathInvestigation].entry[ExaminerContacted] = Reference(ExaminerContacted-Example1)
 // The next line shouldn't be necessary
@@ -209,7 +209,7 @@ Description: "DeathCertificateDocument-Example2 (with coded content)"
 * insert addentry(Observation, EmergingIssues-Example1)
 * insert addentry(Observation, DecedentPregnancyStatus-Example1)
 * insert addentry(Observation, TobaccoUseContributedToDeath-Example1)
-* insert addentry(Observation, DeathDate-Example2)
+* insert addentry(Observation, DeathDate-Example2-UnkDateTime)
 * insert addentry(Observation, SurgeryDate-Example1)
 * insert addentry(Observation, ExaminerContacted-Example1)
 * insert addentry(Observation, MannerOfDeath-Example1)

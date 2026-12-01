@@ -31,6 +31,7 @@ Alias: $provinces = http://canadapost.ca
 
 Alias: $dataabsentreason401 = http://hl7.org/fhir/ValueSet/data-absent-reason|4.0.1
 Alias: $DataAbsentReason = http://hl7.org/fhir/StructureDefinition/data-absent-reason
+Alias: $TimePrecision = http://hl7.org/fhir/StructureDefinition/time-precision
 // USCore
 Alias: USCoreRelatedPerson = http://hl7.org/fhir/us/core/StructureDefinition/us-core-relatedperson
 Alias: USCorePractitioner = http://hl7.org/fhir/us/core/StructureDefinition/us-core-practitioner
