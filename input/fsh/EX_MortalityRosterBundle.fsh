@@ -10,5 +10,5 @@ Description: "MortalityRosterBundle-Example1"
 * insert addentry(Patient, Decedent-Example3)
 * insert addentry(RelatedPerson, DecedentFather-Example1)
 * insert addentry(RelatedPerson, DecedentMother-Example1)
-* insert addentry(Observation, DeathDate-Example3-MortRoster)
+* insert addentry(Observation, DeathDate-Example3)
 * insert addentry(Location, DeathLocation-Example3)

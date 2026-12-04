@@ -33,7 +33,7 @@ Description: "DeathDate-Example2 - death date with known year and month, unknown
 // datetimePronouncedDead component is intentionally absent.
 * component[placeOfDeath].valueCodeableConcept = $sct#16983000 "Death in hospital"
 
-Instance: DeathDate-Example3-MortRoster
+Instance: DeathDate-Example3
 InstanceOf: DeathDate
 Usage: #example
 Description: "DeathDate-Example3 - Stripped down for Mortality Roster"

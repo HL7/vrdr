@@ -1,3 +1,8 @@
+### Unpublished changes
+* Partial time for minutes unknown [FHIR-58279](https://jira.hl7.org/browse/FHIR-58279)
+* Update IJE excel from 2021 to current version 2024
+* Fix instances that use data absent reason of 'unknown' for time, when a time is provided.
+
 ### VRDR STU2.2 (September 2023)
 * __Typos__:  Fixed some typos and extra, missing commas
 * __Links__:  Fixed some broken links in the narrative

@@ -36,54 +36,6 @@ Description: "InjuryLocation-Example1"
 * name = "Home"
 * address.text = "5590 Lockwood Drive 20621 US"
 
-Instance: InjuryIncident-ExamplePartialTime1
-InstanceOf: Observation
-Usage: #example
-* meta.profile = "http://hl7.org/fhir/us/vrdr/StructureDefinition/vrdr-injury-incident"
-* status = #final
-* code = $loinc#11374-6
-* component[0].code = $loinc#69444-8
-* component[=].valueCodeableConcept = $v2-0136#N "No"
-* component[+].code = $loinc#69450-5
-* component[=].valueCodeableConcept.text = "Home"
-* component[+].code = $loinc#69451-3
-* component[=].valueCodeableConcept = $v3-NullFlavor#OTH "Other"
-* component[=].valueCodeableConcept.text = "Hoverboard Rider"
-* subject = Reference(Patient/Decedent-Example1)
-* effectiveDateTime = "2019-11-02T13:00:00-05:00"
-* effectiveDateTime.extension.url = "http://hl7.org/fhir/StructureDefinition/time-precision"
-* effectiveDateTime.extension.valueCode = #h
-* valueCodeableConcept.text = "drug toxicity"
-
-Instance: InjuryIncident-ExamplePartialTime2
-InstanceOf: Observation
-Usage: #example
-* meta.profile = "http://hl7.org/fhir/us/vrdr/StructureDefinition/vrdr-injury-incident"
-* status = #final
-* code = $loinc#11374-6
-* component[0].code = $loinc#69444-8
-* component[=].valueCodeableConcept = $v2-0136#N "No"
-* component[+].code = $loinc#69450-5
-* component[=].valueCodeableConcept.text = "Home"
-* component[+].code = $loinc#69451-3
-* component[=].valueCodeableConcept = $v3-NullFlavor#OTH "Other"
-* component[=].valueCodeableConcept.text = "Hoverboard Rider"
-* subject = Reference(Patient/Decedent-Example1)
-* effectiveDateTime.extension.url = "http://hl7.org/fhir/us/vrdr/StructureDefinition/PartialDateTime"
-* effectiveDateTime.extension.extension[0].url = "http://hl7.org/fhir/us/vrdr/StructureDefinition/Date-Year"
-* effectiveDateTime.extension.extension[=].valueUnsignedInt = 2019
-* effectiveDateTime.extension.extension[+].url = "http://hl7.org/fhir/us/vrdr/StructureDefinition/Date-Month"
-* effectiveDateTime.extension.extension[=].valueUnsignedInt = 11
-* effectiveDateTime.extension.extension[+].url = "http://hl7.org/fhir/us/vrdr/StructureDefinition/Date-Day"
-* effectiveDateTime.extension.extension[=].valueUnsignedInt.extension.url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
-* effectiveDateTime.extension.extension[=].valueUnsignedInt.extension.valueCode = #unknown
-* effectiveDateTime.extension.extension[+].url = "http://hl7.org/fhir/us/vrdr/StructureDefinition/Date-Time"
-* effectiveDateTime.extension.extension[=].valueTime = "13:00:00"
-* effectiveDateTime.extension.extension[=].valueTime.extension.url = "http://hl7.org/fhir/StructureDefinition/time-precision"
-* effectiveDateTime.extension.extension[=].valueTime.extension.valueCode = #h
-* valueCodeableConcept.text = "drug toxicity"
-
-
 Instance: InjuryIncident-PartialTime-MissingMinsExample
 InstanceOf: InjuryIncident
 Title: "Injury Incident with Component-Level Partial Time"
